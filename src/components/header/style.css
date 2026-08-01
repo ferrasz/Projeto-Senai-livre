@@ -1,0 +1,20 @@
+header{
+    display: flex;
+    justify-content: end;
+    padding: 10px 35px;
+    background-color: #e30613;
+}
+
+header nav a{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    font-size: 20px;
+    color: #fff;
+    font-weight: 600;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+header nav a img{
+    width: 40px;
+}
